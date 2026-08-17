@@ -1,0 +1,947 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Home Decor World</title>
+
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    
+    <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <style>
+
+        body {
+            background-color: #fff8f0;
+            font-family: Arial, sans-serif;
+        }
+
+        
+
+        .navbar {
+            background-color: #3e2723;
+        }
+
+        .navbar-brand {
+            color: white !important;
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        .navbar-nav .nav-link {
+            color: white !important;
+            margin: 0 8px;
+        }
+
+        .navbar-nav .nav-link:hover {
+            color: #e8b89a !important;
+        }
+
+        .shop-btn {
+            background-color: #c97b63;
+            color: white;
+            border: none;
+            border-radius: 25px;
+            padding: 9px 18px;
+        }
+
+        .shop-btn:hover {
+            background-color: #a95f4a;
+            color: white;
+        }
+
+    
+
+        .hero {
+            padding: 70px 0;
+        }
+
+        .hero h1 {
+            color: #3e2723;
+            font-size: 50px;
+            font-weight: bold;
+        }
+
+        .hero p {
+            color: #6d5148;
+            font-size: 18px;
+            line-height: 1.7;
+        }
+
+        .hero img {
+            width: 100%;
+            height: 400px;
+            object-fit: cover;
+            border-radius: 30px;
+        }
+
+        
+
+        .section-title {
+            color: #3e2723;
+            font-weight: bold;
+        }
+
+    
+
+        .category-card {
+            border: none;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 5px 18px rgba(62, 39, 35, 0.12);
+            transition: 0.3s;
+        }
+
+        .category-card:hover {
+            transform: translateY(-8px);
+        }
+
+        .category-card img {
+            height: 220px;
+            object-fit: cover;
+        }
+
+    
+
+        .product-card {
+            border: none;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 5px 18px rgba(62, 39, 35, 0.12);
+            transition: 0.3s;
+        }
+
+        .product-card:hover {
+            transform: scale(1.03);
+        }
+
+        .product-card img {
+            height: 230px;
+            object-fit: cover;
+        }
+
+        .price {
+            color: #c97b63;
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+    
+
+        .why-box {
+            background-color: white;
+            padding: 30px;
+            border-radius: 20px;
+            text-align: center;
+            height: 100%;
+            box-shadow: 0 5px 18px rgba(62, 39, 35, 0.10);
+        }
+
+        .why-box i {
+            color: #c97b63;
+            font-size: 40px;
+        }
+
+        .cta {
+            background-color: #c97b63;
+            color: white;
+            padding: 50px 20px;
+            border-radius: 30px;
+        }
+
+
+        footer {
+            background-color: #8d6e63;
+            color: white;
+        }
+
+        footer a {
+            color: white;
+            text-decoration: none;
+        }
+
+        footer a:hover {
+            color: #ffe0d0;
+        }
+
+        .social-icons {
+            display: flex;
+            justify-content: flex-start;
+        }
+
+        .social-icons a {
+            font-size: 22px;
+            justify-content: flex-start;
+        }
+
+
+        .socal-icons a {
+            font-size: 22px;
+            margin-right: 15px;
+        }
+
+
+
+
+        @media (max-width:768) {
+            .hero {
+                padding: 40px;
+            }
+            .hero h1 {
+                font-size: 36px;
+            }
+            .hero-img {
+                height: 280px;
+            }
+            footer {
+                text-align: center;
+            }
+            footer .social-icons {
+                justify-content: center;
+            }
+            footer .social-icons a {
+                margin: 0 7px;
+            }
+        }
+
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg">
+
+    <div class="container-fluid px-4">
+
+        <a class="navbar-brand" href="index.html">
+            🏠 Home Decor World
+        </a>
+
+        <button class="navbar-toggler bg-light"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarNav">
+
+            <span class="navbar-toggler-icon"></span>
+
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+
+            <ul class="navbar-nav ms-auto align-items-lg-center">
+
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html">
+                        Home
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="products.html">
+                        Products
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="gallery.html">
+                        Gallery
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="about.html">
+                        About
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="services.html">
+                        Services
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="contact.html">
+                        Contact
+                    </a>
+                </li>
+
+                <li class="nav-item ms-lg-3 mt-2 mt-lg-0">
+
+                    <a href="products.html"
+                       class="btn shop-btn">
+                        Shop Now
+                    </a>
+
+                </li>
+
+            </ul>
+
+        </div>
+
+    </div>
+
+</nav>
+
+
+
+
+<section class="hero">
+
+    <div class="container-fluid px-4">
+
+        <div class="row align-items-center g-5">
+
+            <div class="col-lg-6">
+
+                <h1>
+                    Make Your Home
+                    <br>
+                    Beautiful & Cozy
+                </h1>
+
+                <p>
+                    Discover stylish furniture and beautiful
+                    home décor pieces designed to make every
+                    corner of your home special.
+                </p>
+
+                <a href="products.html"
+                   class="btn shop-btn">
+                    Explore Collection
+                </a>
+
+            </div>
+
+
+            <div class="col-lg-6">
+
+                <img src="hero.jpg"
+                     alt="Beautiful Home Interior">
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+
+<section class="py-5">
+
+    <div class="container-fluid px-4">
+
+        <div class="text-center mb-5">
+
+            <h2 class="section-title">
+                Shop By Category
+            </h2>
+
+            <p class="text-muted">
+                Find everything you need to style your home
+            </p>
+
+        </div>
+
+
+        <div class="row g-4">
+
+
+
+            <div class="col-md-6 col-lg-3">
+
+                <div class="card category-card">
+
+                    <img src="living room.jpg"
+                         class="card-img-top"
+                         alt="Living Room">
+
+                    <div class="card-body text-center">
+
+                        <h5>
+                            Living Room
+                        </h5>
+
+                        <p class="text-muted">
+                            Stylish furniture for your living space.
+                        </p>
+
+                        <a href="products.html"
+                           class="btn shop-btn">
+                            Explore
+                        </a>
+
+                    </div>
+
+                </div>
+            </div>
+
+
+            <div class="col-md-6 col-lg-3">
+
+    <div class="card category-card">
+
+        <img src="bed room.jpg"
+             class="card-img-top"
+             alt="Bedroom Decor">
+
+        <div class="card-body text-center">
+
+            <h5>
+                Bedroom Decor
+            </h5>
+
+            <p class="text-muted">
+                Create a peaceful and cozy bedroom.
+            </p>
+
+            <a href="products.html"
+               class="btn shop-btn">
+                Explore
+            </a>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+
+
+<div class="col-md-6 col-lg-3">
+
+    <div class="card category-card">
+
+        <img src="lighting.jpg"
+             class="card-img-top"
+             alt="Lighting">
+
+        <div class="card-body text-center">
+
+            <h5>
+                Lighting
+            </h5>
+
+            <p class="text-muted">
+                Brighten your home with elegant lights.
+            </p>
+
+            <a href="products.html"
+               class="btn shop-btn">
+                Explore
+            </a>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+
+
+<div class="col-md-6 col-lg-3">
+
+    <div class="card category-card">
+
+        <img src="wall decor.jpg"
+             class="card-img-top"
+             alt="Wall Decor">
+
+        <div class="card-body text-center">
+
+            <h5>
+                Wall Decor
+            </h5>
+
+            <p class="text-muted">
+                Give your walls a beautiful makeover.
+            </p>
+
+            <a href="products.html"
+               class="btn shop-btn">
+                Explore
+            </a>
+
+        </div>
+
+    </div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<section class="py-5">
+
+    <div class="container-fluid px-4">
+
+        <div class="text-center mb-5">
+
+            <h2 class="section-title">
+                Featured Products
+            </h2>
+
+            <p class="text-muted">
+                Beautiful pieces selected for your home
+            </p>
+
+        </div>
+
+
+        <div class="row g-4">
+
+
+        
+
+            <div class="col-md-6 col-lg-3">
+
+                <div class="card product-card">
+
+                    <img src="sofa.jpg"
+                         class="card-img-top"
+                         alt="Modern Sofa">
+
+                    <div class="card-body">
+
+                        <h5>
+                            Modern Sofa
+                        </h5>
+
+                        <p class="text-muted">
+                            Elegant and comfortable sofa.
+                        </p>
+
+                        <p class="price">
+                            ₹18,999
+                        </p>
+
+                        <a href="products.html"
+                           class="btn shop-btn">
+                            View Product
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+
+            <div class="col-md-6 col-lg-3">
+
+                <div class="card product-card">
+
+                    <img src="lamp.jpg"
+                         class="card-img-top"
+                         alt="Decorative Lamp">
+
+                    <div class="card-body">
+
+                        <h5>
+                            Decorative Lamp
+                        </h5>
+
+                        <p class="text-muted">
+                            Add warmth and style to your room.
+                        </p>
+
+                        <p class="price">
+                            ₹2,499
+                        </p>
+
+                        <a href="products.html"
+                           class="btn shop-btn">
+                            View Product
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="col-md-6 col-lg-3">
+
+    <div class="card product-card">
+
+        <img src="mirror.jpg"
+             class="card-img-top"
+             alt="Round Wall Mirror">
+
+        <div class="card-body">
+
+            <h5>
+                Round Wall Mirror
+            </h5>
+
+            <p class="text-muted">
+                A modern touch for your walls.
+            </p>
+
+            <p class="price">
+                ₹3,299
+            </p>
+
+            <a href="products.html"
+               class="btn shop-btn">
+                View Product
+            </a>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+
+
+<div class="col-md-6 col-lg-3">
+
+    <div class="card product-card">
+
+        <img src="vase.jpg"
+             class="card-img-top"
+             alt="Decorative Vase">
+
+        <div class="card-body">
+
+            <h5>
+                Decorative Vase
+            </h5>
+
+            <p class="text-muted">
+                Perfect for adding an artistic touch.
+            </p>
+
+            <p class="price">
+                ₹999
+            </p>
+
+            <a href="products.html"
+               class="btn shop-btn">
+                View Product
+            </a>
+
+        </div>
+
+    </div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+
+<section class="py-5">
+
+    <div class="container-fluid px-4">
+
+        <div class="text-center mb-5">
+
+            <h2 class="section-title">
+                Why Choose Us?
+            </h2>
+
+            <p class="text-muted">
+                Making your home beautiful is our passion.
+            </p>
+
+        </div>
+
+        <div class="row g-4">
+
+            
+
+            <div class="col-md-6 col-lg-3">
+
+                <div class="why-box">
+
+                    <i class="bi bi-stars"></i>
+
+                    <h5 class="mt-3">
+                        Unique Designs
+                    </h5>
+
+                    <p class="text-muted">
+                        Beautiful and modern designs
+                        for every home.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+
+
+            <div class="col-md-6 col-lg-3">
+
+                <div class="why-box">
+
+                    <i class="bi bi-gem"></i>
+
+                    <h5 class="mt-3">
+                        Premium Quality
+                    </h5>
+
+                    <p class="text-muted">
+                        Quality products made to last
+                        for years.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+        
+
+            <div class="col-md-6 col-lg-3">
+
+                <div class="why-box">
+
+                    <i class="bi bi-truck"></i>
+
+                    <h5 class="mt-3">
+                        Fast Delivery
+                    </h5>
+
+                    <p class="text-muted">
+                        Safe and reliable delivery
+                        to your doorstep.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+    
+
+            <div class="col-md-6 col-lg-3">
+
+                <div class="why-box">
+
+                    <i class="bi bi-heart"></i>
+
+                    <h5 class="mt-3">
+                        Customer Care
+                    </h5>
+
+                    <p class="text-muted">
+                        Friendly support whenever
+                        you need us.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+
+<section class="py-5">
+
+    <div class="container-fluid px-4">
+
+        <div class="cta text-center">
+
+            <h2>
+                Give Your Home a New Look
+            </h2>
+
+            <p class="mt-3">
+                Explore our collection and discover
+                something beautiful for every room.
+            </p>
+
+            <a href="products.html" class="btn btn-light px-4 mt-2">
+                Shop Collection
+            </a>
+            </div>
+    </div>
+</section>
+
+
+
+
+<footer class="pt-5 pb-3">
+
+    <div class="container-fluid px-4">
+
+        <div class="row g-4">
+
+
+
+
+            <div class="col-lg-4">
+
+                <h4>
+                    🏠 Home Decor World
+                </h4>
+
+                <p>
+                    Bringing style, comfort and beauty
+                    into every home.
+                </p>
+
+                <div class="social-icons">
+
+                    <a href="#">
+                        <i class="bi bi-facebook"></i>
+                    </a>
+
+                    <a href="#">
+                        <i class="bi bi-instagram"></i>
+                    </a>
+
+                    <a href="#">
+                        <i class="bi bi-twitter"></i>
+                    </a>
+
+                    <a href="#">
+                        <i class="bi bi-youtube"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            
+
+            <div class="col-lg-2">
+
+                <h5>
+                    Quick Links
+                </h5>
+
+                <p>
+                    <a href="index.html">
+                        Home
+                    </a>
+                </p>
+
+                <p>
+                    <a href="products.html">
+                        Products
+                    </a>
+                </p>
+
+                <p>
+                    <a href="gallery.html">
+                        Gallery
+                    </a>
+                </p>
+
+            </div>
+
+
+            
+
+            <div class="col-lg-3">
+
+                <h5>
+                    Explore
+                </h5>
+
+                <p>
+                    <a href="about.html">
+                        About Us
+                    </a>
+                </p>
+
+                <p>
+                    <a href="services.html">
+                        Services
+                    </a>
+                </p>
+
+                <p>
+                    <a href="contact.html">
+                        Contact
+                    </a>
+                </p>
+
+            </div>
+
+
+            
+
+            <div class="col-lg-3">
+
+                <h5>
+                    Contact Us
+                </h5>
+
+                <p>
+                    <i class="bi bi-geo-alt"></i>
+                      5 Community Center, New Colony, Chennai, Tamil Nadu
+                </p>
+
+                <p>
+                    <i class="bi bi-telephone"></i>
+                    +91 98760 12345
+                </p>
+
+                <p>
+                    <i class="bi bi-envelope"></i>
+                    homedecorworld@gmail.com
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <hr>
+
+
+
+        <div class="text-center">
+
+            <p class="mb-0">
+                © 2026 Home Decor World. All Rights Reserved.
+            </p>
+
+        </div>
+
+    </div>
+
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    
+</body>
+</html>
